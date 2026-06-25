@@ -1,0 +1,75 @@
+
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence Base</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-zinc-900">
+
+    <div class="max-w-4xl mx-auto px-6 py-16">
+        
+        <!-- Header -->
+        <div class="flex items-center gap-x-4 mb-14">
+            <img src="logo.jpg" 
+                 alt="Evidence Base Logo" 
+                 class="w-12 h-12 rounded-2xl object-cover shadow-md ring-1 ring-zinc-200">
+            <h1 class="text-2xl font-semibold tracking-tight">Evidence Base</h1>
+        </div>
+
+        <!-- Headline -->
+        <div class="mb-10">
+            <h2 class="text-5xl font-semibold tracking-tighter leading-none">
+                Evidenzbasierte Plattform für Biohacking
+            </h2>
+        </div>
+
+        <!-- Beschreibung (Text zuerst) -->
+        <div class="bg-zinc-50 border border-zinc-200 rounded-3xl p-8 mb-14">
+            <p class="text-zinc-700 leading-relaxed text-[15px]">
+                Evidence Base ist eine App für evidenzbasiertes Biohacking. 
+                Nutzer können Nahrungsergänzungsmittel, Lebensstile und gesundheitsbezogene Themen wissenschaftlich fundiert recherchieren, bewerten und vergleichen. 
+                Die App kombiniert wissenschaftliche Studien mit Community-Erfahrungen und ermöglicht das Erstellen, Speichern und Teilen personalisierter Stacks sowie den Zugriff auf eine wachsende Studienbibliothek.
+            </p>
+        </div>
+
+        <!-- Großes Logo danach -->
+        <div class="flex justify-center mb-16">
+            <img src="logo.jpg" 
+                 alt="Evidence Base App Logo" 
+                 class="w-80 h-80 rounded-3xl object-cover shadow-2xl ring-1 ring-zinc-200">
+        </div>
+
+        <!-- Launch Info -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-14">
+            <div class="bg-white border border-zinc-200 rounded-3xl p-6">
+                <div class="text-sm text-zinc-500 mb-1">Launch</div>
+                <div class="text-3xl font-semibold tracking-tight">1. August 2026</div>
+            </div>
+            <div class="bg-white border border-zinc-200 rounded-3xl p-6">
+                <div class="text-sm text-zinc-500 mb-1">Verfügbar als</div>
+                <div class="text-3xl font-semibold tracking-tight">iOS &amp; Android App</div>
+            </div>
+        </div>
+
+        <!-- Kontakt -->
+        <div class="text-center">
+            <p class="text-zinc-500 mb-1 text-sm">Kontakt</p>
+            <a href="mailto:info@evidence-base.app" 
+               class="text-emerald-600 hover:text-emerald-700 text-lg font-medium">
+                info@evidence-base.app
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
